@@ -15,5 +15,7 @@ def main():
 
     validate_password(password)
 
+    a_password(password)
+
 if __name__ == "__main__":
     main()
